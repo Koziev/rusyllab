@@ -1,0 +1,17 @@
+[project]
+name = "rusyllab"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = []
+
+[project.optional-dependencies]
+testing = [
+    "pytest>=8.3.5",
+]
+
+[tool.pytest.ini_options]
+markers = [
+    'integration: integration test'
+]

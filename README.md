@@ -2,7 +2,7 @@
 
 [![Build status](https://travis-ci.org/Koziev/rusyllab.svg?master)](https://travis-ci.org/Koziev)
 
-Simple Python 2/3 package for breaking Russian words into syllables.
+Simple Python 3 package for breaking Russian words into syllables.
 
 ## Installation
 
@@ -10,6 +10,12 @@ Type in console:
 
 ```
 pip install git+https://github.com/Koziev/rusyllab
+```
+
+or via `uv`:
+
+```
+uv run pip install git+https://github.com/Koziev/rusyllab
 ```
 
 ## API
